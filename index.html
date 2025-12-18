@@ -1,0 +1,110 @@
+<html>
+    <head>
+        <title>video</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.8">
+        <link rel="stylesheet" href="style.css">
+        <style>
+            .body{
+                font-family: 'poppins',sans-serif;
+                margin:0;
+            }
+            .container{
+                width:900px;
+                max-width:90vw;
+                margin:auto;
+                text-align:center;
+                padding-top: 10px;
+            }
+            .svg{
+                width:30px;
+            }
+            .header{
+                display:flex;
+                align-items:center;
+                justify-content:space-between;
+                padding:20px 0;
+            }
+            .header .icon-cart span{
+                position:relative;
+            }
+
+            .header .icon-cart span{
+                display:block;
+                width:30px;
+                height:30px;
+                background-color:red;
+                justify-content:center;
+                align-items:center;
+                color:#fff;
+                border-radius: 50%;
+                position:absolute;
+                top:50px;
+                right:-20px;
+            }
+            .listproduct .item img{
+                filter:drop-shadow(0 50px 20px #0009);
+            }
+            .listproduct{
+                display:grid;
+                grid-template-columns: repeat(4,1fr);
+                gap:20px;
+            }
+            .listproduct .item{
+                background-color:#eeeee6;
+                padding:20px;
+                border-radius:20px;
+            }
+            .listproduct .item h2{
+                font-weight:500;
+                font-size:large;
+            }
+            .listproduct .item .price{
+                letter-spacing:7px;
+                font-size:small;
+            }
+            .listproduct .item button{
+                background-color: #353432;
+                color:#eee;
+                padding:5px 10px;
+                border-radius: 20px;
+                margin-top:10px;
+                border:none;
+                cursor:pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="LISTPRODUCT">
+        <div class="items">
+            <img src="imgruman.png" alt="">
+            <h2>NAME PRODUCT</h2>
+            <div class="price">200</div>
+            <button class="addcart">
+                add to carrt
+            </button>
+        </div>
+        </div>
+        <div class="carttab">
+            <h1>shopping cart</h1>
+            <div class="listcart">
+            </div>
+            <div class="btn">
+                <button class="close">CLOSE</button>
+                <button class="checkout">CHECKOUT</button>
+        <div class="container">
+            <header>
+                <div class="title">PRODUCT LIST
+                <div class="icon-cart">
+                    <svg class="w-6 text-gray-800 dark:text-white" aria-hidden="true">
+                        <path stroke="currentcolor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6">
+
+                        </path>
+                    </svg>
+                    <span>8</span>
+                    </div>
+            </header>
+            </div>
+            <script src="rumman.png"></script>
+    </body>
+</html>
